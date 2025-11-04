@@ -1,4 +1,4 @@
-﻿namespace Pruebas_de_snake
+﻿namespace Solid_Snake
 {
     public partial class formSnake
     {

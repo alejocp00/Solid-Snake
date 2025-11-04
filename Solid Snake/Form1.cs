@@ -11,7 +11,7 @@ using System.Runtime.Serialization.Formatters.Binary;
 using System.IO;
 using System.Windows.Forms;
 
-namespace Pruebas_de_snake
+namespace Solid_Snake
 {
     public partial class formSnake : Form
     {
@@ -1129,20 +1129,20 @@ namespace Pruebas_de_snake
         {
             if (aPintar.Nombre == "Cabeza")
             {
-                gr.DrawImage(Pruebas_de_snake.Properties.Resources.snake, x, y, ancho, altura);
+                gr.DrawImage(Solid_Snake.Properties.Resources.snake, x, y, ancho, altura);
             }//Venom Snake es la cabeza
             else
             {
                 if (aPintar.Nombre == "Cuerpo")
                 {
-                    gr.DrawImage(Pruebas_de_snake.Properties.Resources.DD, x, y, ancho, altura);
+                    gr.DrawImage(Solid_Snake.Properties.Resources.DD, x, y, ancho, altura);
 
                 }//Cuerpo es el cuerpo
                 else
                 {
                     if (aPintar.Nombre == "Huevos")
                     {
-                        gr.DrawImage(Pruebas_de_snake.Properties.Resources.quiet, x, y, ancho, altura);
+                        gr.DrawImage(Solid_Snake.Properties.Resources.quiet, x, y, ancho, altura);
                         RectangleF aPintarNumero = new RectangleF(x + ancho / 2, y + altura / 2, ancho, altura);
                         Font FuenteNumero = new Font(DefaultFont, FontStyle.Bold);
                         gr.DrawString("" + aPintar.Cantidad, FuenteNumero, Brushes.Black, aPintarNumero);
@@ -1154,13 +1154,13 @@ namespace Pruebas_de_snake
                     {
                         if (aPintar.Nombre == "Mina")
                         {
-                            gr.DrawImage(Pruebas_de_snake.Properties.Resources.mina1, x, y, ancho, altura);
+                            gr.DrawImage(Solid_Snake.Properties.Resources.mina1, x, y, ancho, altura);
                             //gr.DrawEllipse(Pens.Black, x, y, ancho, altura);
                         }//Mina son los obstaculos
                         else
                         {
 
-                            if (aPintar.Nombre == "Exploción") gr.DrawImage(Pruebas_de_snake.Properties.Resources.explocion, x, y, ancho, altura);
+                            if (aPintar.Nombre == "Exploción") gr.DrawImage(Solid_Snake.Properties.Resources.explocion, x, y, ancho, altura);
                             //gr.DrawEllipse(Pens.Red, x, y, ancho, altura);
                         }//Va apintar la explocion
                     }
